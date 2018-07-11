@@ -10,7 +10,8 @@ Se utilizo la libreria Facebook4j para realizar la conexion con el API de Facebo
 
 ## Proyecto
 ### Diagrama de flujo
-![Diagrama](https://www.dropbox.com/s/gfi7i5sug3qquug/evidencia%202.jpg?dl=0)
+[Diagrama de flujo](https://photos-6.dropbox.com/t/2/AADoIxu2B-3_INkTwcL1byRyzgaDq58aFPxezR7tBa0eUA/12/117846250/jpeg/32x32/1/_/1/2/evidencia%202.jpg/EOSt9VoYtNs1IAIoAg/6BT6Ebk3jUnctxnCis1BY0c-kAjxuqHEzXsVxSw2QPM?size=2048x1536&size_mode=3)
+Debido a que tuve varios problemas al importar mi diagrama de flujo al wiki, dejare un enlace que los dirigiria al diagrama de flujo ubicado en mi dropbox
 
 ### Clases
 **org.fbcmd4j.Main**  
