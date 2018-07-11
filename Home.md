@@ -1,8 +1,3 @@
-## Tabla de contenidos
-* [Acerca de](#acerca-de)
-* [Proyecto](#proyecto)
-* [Guías](#gu%C3%ADas)
-
 ## Acerca de
 **fbcmd4j** es un cliente de Facebook en línea de comando desarrollado por Hector Casas con fines educativos para la materia de Computación en Java.
 
